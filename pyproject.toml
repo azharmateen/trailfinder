@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trailfinder"
+version = "0.1.0"
+description = "Log analyzer: parse, structure, correlate, and search logs from multiple sources"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "trailfinder contributors"}]
+keywords = ["logging", "log-analysis", "correlation", "search", "devops"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Logging",
+]
+dependencies = [
+    "click>=8.0",
+    "rich>=13.0",
+]
+
+[project.scripts]
+trailfinder = "trailfinder.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["trailfinder*"]
