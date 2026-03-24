@@ -1,5 +1,8 @@
 # trailfinder
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic&logoColor=white)](https://claude.ai/code)
+
+
 Log analyzer: parse, structure, correlate, and search logs from multiple sources.
 
 ## Features
